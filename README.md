@@ -168,6 +168,7 @@
 - [阮一峰-每周分享](https://www.yuque.com/ruanyf/share)
 - [Inoreader](https://www.inoreader.com/) 在线的 RSS 阅读平台，遇到好的博客，通常都会订阅一下，RSS 发现来源：[feedx](https://feedx.net/)、[RSSHub](https://docs.rsshub.app/) 能够发现很多 RSS 地址
 - [钛媒体](http://www.tmtpost.com/) 一些科技新闻质量还不错
+- [BotsTest](https://botstest.com/) 机器人与具身智能资源目录，可查看带来源链接的机器人规格，并查找模型、数据集和评测基准
 - [SlideShare](https://www.slideshare.net/) PPT 分享的网站，推荐
 
 ### 电子书
