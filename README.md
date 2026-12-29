@@ -249,6 +249,7 @@
 ### 图片工具
 
 - [TinyPng](https://tinypng.com/) 在线图片压缩网站
+- [LobbyClip](https://www.lobbyclip.com/zh/) Free two-photo layout previews and PNG downloads without sign-in; separate video generation is paid.
 - [Trianglify](https://trianglify.io/) 自己动手生成三角立体背景图片
 - [vectormagic](https://vectormagic.com/) 将图片转换成矢量图片
 - [logoly.pro](https://logoly.pro/) 可以自定义生成类似 `porxhub` 风格的图片，我的 [wiki logo](https://awesome-wiki.github.io/awesome-wiki-bookmarks/#/) 就是这么做的
