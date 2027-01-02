@@ -321,6 +321,7 @@
 
 ## 娱乐
 
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) 免费中英双语独立游戏攻略，提供餐具解锁计算器及本地蛋糕口味清单，无需注册；非游戏官方发行。
 - [A SOFT MURMUR](https://asoftmurmur.com/) 白噪音网站，可以组合模拟出各个场景，工作时听听，静静心
 - [Pandownload](https://www.baiduwp.com/) 网盘下载器
 - [谷歌访问助手](http://www.ggfwzs.com/)
